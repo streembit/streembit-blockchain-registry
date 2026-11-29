@@ -14,7 +14,7 @@ Published at https://sbrit.org/open-calls
 
 **Application window**
 - Opens 2026-11-10 00:00 UTC
-- Closes 2026-12-01 00:00 UTC
+- Closes 2026-12-05 00:00 UTC
 
 **How to apply**
 
@@ -28,26 +28,20 @@ Accountable Node
 - Operate a node on the public test network continuously for at least 48 hours before the window closes.
 - Demonstrate control of the published signing key.
 - Pass the published readiness checks before the window closes.
+- Pass the stress test on its own test network before the window closes.
 
 Validator
+- Be registered and operating the validator software on the public test network by 2026-12-03 00:00 UTC.
 - Operate the validator software on the public test network continuously for at least 48 hours before the window closes.
 - Pass the published readiness checks before the window closes. The checks also prove control of the signing key and the endpoint.
+- Pass the stress test on the public test network at 2026-12-04 12:00 UTC.
 
 **Machine requirements**
 
-Accountable Node
-- At least 96 CPU cores
-- 1024 GB memory
-- NVMe disks
-- 20 Gbps network link
-- High availability (HA), with a switchover time of no more than 10 seconds
+No machine size is prescribed. The machine must sustain the stress test: 100 transactions per second for 10 minutes.
 
-Validator
-- At least 64 CPU cores
-- 512 GB memory
-- NVMe disks
-- 20 Gbps network link
-- High availability (load balanced)
+- Accountable Node: the test runs on the applicant's test network; every transaction is included and the 95th percentile confirmation time is under 1 second.
+- Validator: the test runs once, on the public test network at 2026-12-04 12:00 UTC; the validator stays synchronised and attests every set it is selected for within the deadline, without being excluded from selection.
 
 **Who qualifies**
 - Accountable Node: the registration is complete, made within the window, verified by the Foundation, and passes readiness.
@@ -61,7 +55,11 @@ For each class, every qualifying applicant is admitted up to the number of place
 
 Used only if qualifying applicants in a class exceed its places. The seed is the hash of the first block on the public test network produced after the window closes. Method: for each qualifying applicant in the class, compute SHA-256 over the raw bytes of the seed block hash followed by the raw bytes of the applicant's compressed signing public key (33 bytes). For an Accountable Node, this is its block-signing key. Order the applicants by the resulting hash, read as an unsigned big-endian number, lowest first. The first applicants up to the number of places are admitted; the rest form the waiting list in that order. Anyone can reproduce the draw from the seed and the registrations on the test network. The Foundation has no discretion between qualifying applicants.
 
-**Selection recorded by** 2026-12-05: applications and the draw seed on the public test network. The admitted participants are registered on the Streembit chain in the bootstrap sequence at genesis.
+**Validator IDs**
+
+The Foundation assigns the validator ID of every admitted validator to its signing public key: `validator-01`, `validator-02` and so on, in the order of the draw method above, lowest hash first. The order is computed also when no draw is needed. The ID chosen on the test network is not carried over. The assigned IDs are published with the results.
+
+**Selection recorded by** 2026-12-10: applications and the draw seed on the public test network; the qualifying applicants, the draw order, the admitted participants and the waiting list in `open-calls/2026-results.md` of the `streembit-blockchain-registry` repository. The admitted participants are registered on the Streembit chain in the bootstrap sequence at genesis.
 
 ## Text of the call
 
