@@ -1,0 +1,15 @@
+{
+  "name": "testnet-2",
+  "network": "testnet",
+  "chainId": 1338,
+  "genesisTimestamp": 1795778846000,
+  "policy": {
+    "accountableNode": { "nodeId": "node1", "publicKey": "PAAQS43FMNYDENJWNMYQAIICNEMBJEB4RSMQETPX3WHAXBRTSOTAQWXK2EXVQANLPXPCLC3Q63ZJAQ4ECM" },
+    "validators": [
+      { "validatorId": "validator1", "publicKey": "PAAQS43FMNYDENJWNMYQAIIDQ3DGTBAFX5YHFFQ4NIO52NBUA4IZFD2PXESFFMSZM7M476TGKTKHZ6NVVQ" },
+      { "validatorId": "validator2", "publicKey": "PAAQS43FMNYDENJWNMYQAIICYGWEYIEW7OTGUMPJEWT56U7D2MPFDOMPH2QZB6LTZ4RXQS7VDQK5FEIPSE" }
+    ],
+    "approvalThreshold": 2,
+    "approvalSender": "validator1"
+  }
+}
