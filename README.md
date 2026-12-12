@@ -32,6 +32,7 @@ The nodes of a published network must use the registry's file: on `testnet` and 
 | `policies/testnet-1.json` | testnet | 1338 | 1795778846000 (2026-11-27 11:27:26 UTC) | `065bd463615b164615e20bac91faff67afe343d984dad18ac5bb9db64ad67ec5` |
 | `policies/devnet-2.json` | devnet | 1337 | 1795778846000 (2026-11-27 11:27:26 UTC) | `b3183167a794eeeea9975e799c98651a29871e67b7c9fce01ed79164417d4d2c` |
 | `policies/testnet-2.json` | testnet | 1338 | 1795778846000 (2026-11-27 11:27:26 UTC) | `b3183167a794eeeea9975e799c98651a29871e67b7c9fce01ed79164417d4d2c` |
+| `policies/mainnet-1.json` | mainnet | 202612 | 1797077532000 (2026-12-12 12:12:12 UTC) | `94f0ce73a7496abff991fe11519c887d00ecaa4ae796790a865b3212851a20f4` |
 
 The policy hash is the BLAKE2b-256 hash of the policy as the node encodes it. A node logs it when it writes the policy into its store; an operator compares the logged value with this table.
 
@@ -40,3 +41,5 @@ The policy hash is the BLAKE2b-256 hash of the policy as the node encodes it. A 
 `testnet-2` is the policy of the public test network of the genesis Open Call. Its policy is the same as that of `devnet-2`, so the two policy hashes are equal; the network name and the chain id differ.
 
 `devnet-2` and `testnet-2` write each public key as a public key string: the one string of a key, which carries its signature scheme and a checksum. They hold the same nodes and keys as `devnet-1` and `testnet-1`, which write each key as hex and are read only by a node from before the signature schemes; a current node uses the `-2` files.
+
+`mainnet-1` is the policy of the main network. It holds the Accountable Node and the four validators admitted by the Genesis Open Call, as published in [`open-calls/2026-results.md`](open-calls/2026-results.md).

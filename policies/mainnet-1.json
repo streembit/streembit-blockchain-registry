@@ -1,0 +1,17 @@
+{
+  "name": "mainnet-1",
+  "network": "mainnet",
+  "chainId": 202612,
+  "genesisTimestamp": 1797077532000,
+  "policy": {
+    "accountableNode": { "nodeId": "an-zovolt", "publicKey": "PAAQS43FMNYDENJWNMYQAIIDPX4FV7GWTQLDGISE6JFKQD4MJM3P75QQ7TQIFFJKHHWY2N5OE3SG5LDXQE" },
+    "validators": [
+      { "validatorId": "validator-01", "publicKey": "PAAQS43FMNYDENJWNMYQAIICQQVIEU3SPLIEYBGOMWB7M7YYO4LHMHGX4ZT6HUAJBG3NPS4CH7ELXTR3PM" },
+      { "validatorId": "validator-02", "publicKey": "PAAQS43FMNYDENJWNMYQAIIC6JW4X6OX54WRW2R6JACHNYOAXH7RASRMV35YYR2DFUESPPSDYVANXUBPRA" },
+      { "validatorId": "validator-03", "publicKey": "PAAQS43FMNYDENJWNMYQAIICOS243VMP2N72FPAV3QTZWVVRRXL7YW3SNCFAKYUUD65GZ2VEFAHIGSD75Q" },
+      { "validatorId": "validator-04", "publicKey": "PAAQS43FMNYDENJWNMYQAIICWZMJGIECAETIHUV36PDNMM23MYI4RXHRKDS26OP46L66A3EKG7FEYHZS3I" }
+    ],
+    "approvalThreshold": 2,
+    "approvalSender": "validator-01"
+  }
+}
