@@ -19,7 +19,7 @@ Published 2026-12-14. This amendment changes the signing public keys of the admi
 
 ### What changed
 
-Each applicant registered a signing public key on the public testnet network, and the results previously listed those keys. Those are secp256k1 keys, the signature scheme of the software at the time of the Open Call.
+Each applicant registered a signing public key on the public test net network, and the results previously listed those keys. Those are secp256k1 keys, the signature scheme of the software at the time of the Open Call.
 
 In light of current concerns about the long-term security of today's cryptography, the Streembit network must launch with post-quantum signature support. Every signature on the chain will be a hybrid of two schemes, Ed25519 and ML-DSA-65, and both must verify. The reason is security: a signature scheme based on elliptic curves alone is expected to become breakable by quantum computers, and keys and signatures recorded on a chain remain exposed for its whole life. A chain that has not launched can adopt the stronger scheme at no cost to its users. Therefore, the Streembit Blockchain will use the Ed25519 and ML-DSA-65 hybrid cryptography scheme.
 
@@ -36,7 +36,7 @@ The launch software accepts only the hybrid scheme. The keys published above can
 Each admitted participant creates a new signing key of the scheme `ed25519+ml-dsa-65` with the published software and provides its new public key:
 
 - Accountable Node: by a pull request to this repository from the applicant's own GitHub account.
-- Validators: register their public key on the public testnet network. No identity information is collected.
+- Validators: register their public key on the public test net network. No identity information is collected.
 
 
 ### Publication

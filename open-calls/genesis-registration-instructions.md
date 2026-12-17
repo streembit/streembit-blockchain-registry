@@ -44,7 +44,7 @@ No identity information is asked for at any step.
 
 ## Accountable Node
 
-1. **Register.** Create the node's key pair, get test SBRIT as in step 2 of the validator section, and send `register` to the Accountable Node contract. The data is a file with the fields of `contract_inputs/acnode_application.json` of the node software:
+1. **Register.** Create the node's key pair, get test SBRIT as in step 2 of the validator section, and send `register` to the Accountable Node contract. The data is a file with the fields of `contract-inputs/mainnet-1/acnode_application.json` of https://github.com/streembit/streembit-blockchain-registry:
    - `nodeId` and `publicKeys`: your node id and the node's signing public keys
    - `disclosure`: the required disclosures, namely company name, registration number, jurisdiction, the link to the asset evidence and the assets in USD
    - `verifications`: for each verification method of the governance rules, the reference or link to your evidence
@@ -68,7 +68,7 @@ No identity information is asked for at any step.
 
    Keep the network running until the Foundation has checked it.
 4. **Verification.** The Foundation checks the running network against the report, verifies the registration against the linked documents and makes the jurisdictional compliance checks.
-5. **If admitted.** From your own GitHub account, send a pull request to https://github.com/streembit/streembit-blockchain that replaces the placeholder data in `contract_inputs/acnode_application.json` with your registered data, by 2026-12-11. The pull request is merged only if its data is the registration the Foundation verified. A place not taken up by that date goes to the waiting list.
+5. **If admitted.** From your own GitHub account, send a pull request to https://github.com/streembit/streembit-blockchain-registry that replaces the placeholder data in `contract-inputs/mainnet-1/acnode_application.json` with your registered data, by 2026-12-11. The pull request is merged only if its data is the registration the Foundation verified. A place not taken up by that date goes to the waiting list.
 
 ## Dates
 

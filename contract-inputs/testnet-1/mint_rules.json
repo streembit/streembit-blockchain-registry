@@ -1,0 +1,9 @@
+{
+  "intervalMilliSeconds": 3600000,
+  "amountPerInterval": "100",
+  "accountableNodeShare": 10,
+  "validatorShare": 5,
+  "excludeSlashed": false,
+  "excludeUnbonding": false,
+  "notes": "The protocol schedule: 100 SBRIT scheduled per one-hour slot. Allocation: accountableNodeShare percent to each ACTIVE Accountable Node, validatorShare percent to each ACTIVE validator or an equal part of the remainder when that is less; what is not allocated is not minted."
+}
