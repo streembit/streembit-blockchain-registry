@@ -1,7 +1,7 @@
 {
   "name": "mainnet-1",
   "network": "mainnet",
-  "chainId": 202612,
+  "chainId": 1,
   "genesisTimestamp": 1797077532000,
   "policy": {
     "accountableNode": { "nodeId": "an-zovolt", "publicKey": "PAAQS43FMNYDENJWNMYQAIIDPX4FV7GWTQLDGISE6JFKQD4MJM3P75QQ7TQIFFJKHHWY2N5OE3SG5LDXQE" },
