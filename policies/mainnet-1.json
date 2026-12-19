@@ -1,7 +1,7 @@
 {
   "name": "mainnet-1",
   "network": "mainnet",
-  "chainId": 202612,
+  "chainId": 1,
   "genesisTimestamp": 1797077532000,
   "policy": {
     "accountableNode": {
