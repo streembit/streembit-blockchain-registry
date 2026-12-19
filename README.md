@@ -30,7 +30,7 @@ The nodes of a published network must use the registry's file: on `testnet` and 
 |---|---|---|---|---|
 | `policies/devnet-1.json` | devnet | 4 | 1795778846000 (2026-11-27 11:27:26 UTC) | `5e80ac6b5856df3621acb91a937b5907c55fc8f772fd9ed190c7a8527a1eaff8` |
 | `policies/testnet-1.json` | testnet | 2 | 1795778846000 (2026-11-27 11:27:26 UTC) | `5e80ac6b5856df3621acb91a937b5907c55fc8f772fd9ed190c7a8527a1eaff8` |
-| `policies/mainnet-1.json` | mainnet | 202612 | 1797077532000 (2026-12-12 12:12:12 UTC) | `94f0ce73a7496abff991fe11519c887d00ecaa4ae796790a865b3212851a20f4` |
+| `policies/mainnet-1.json` | mainnet | 1 | 1797077532000 (2026-12-12 12:12:12 UTC) | `6446b7047a28252efbd34eb18ed8e10047b874da6869ad0df6410c4bc58112a4` |
 
 The policy hash is the BLAKE2b-256 hash of the policy as the node encodes it. A node logs it when it writes the policy into its store; an operator compares the logged value with this table.
 
