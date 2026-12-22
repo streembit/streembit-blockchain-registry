@@ -1,6 +1,6 @@
 {
   "name": "streembit-blockchain-registry",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Streembit Blockchain Registry",
   "license": "MIT",
   "repository": {
@@ -15,12 +15,14 @@
   "files": [
     "policies",
     "contract-inputs",
-    "open-calls"
+    "open-calls",
+    "client-settings"
   ],
   "exports": {
     "./policies/*.json": "./policies/*.json",
     "./contract-inputs/*.json": "./contract-inputs/*.json",
-    "./open-calls/*.md": "./open-calls/*.md"
+    "./open-calls/*.md": "./open-calls/*.md",
+    "./client-settings/*.json": "./client-settings/*.json"
   },
   "bugs": {
     "url": "https://github.com/streembit/streembit-blockchain-registry/issues"

@@ -1,8 +1,8 @@
 # streembit-blockchain-registry
 
-This repository belongs to [streembit-blockchain](https://github.com/streembit/streembit-blockchain), the node software of the Streembit blockchain. It holds the published files of the blockchain: the Open Call documents, the bootstrap policy of each network and the contract inputs of its bootstrap. The blockchain is governed by the Streembit Blockchain Protocol Specification, in the main repository at [`docs/specifications/streembit-sbrit-protocol-specification.md`](https://github.com/streembit/streembit-blockchain/blob/main/docs/specifications/streembit-sbrit-protocol-specification.md).
+This repository belongs to [streembit-blockchain](https://github.com/streembit/streembit-blockchain), the node software of the Streembit blockchain. It holds the published files of the blockchain: the Open Call documents, the bootstrap policy of each network, the contract inputs of its bootstrap and the client settings of each network. The blockchain is governed by the Streembit Blockchain Protocol Specification, in the main repository at [`docs/specifications/streembit-sbrit-protocol-specification.md`](https://github.com/streembit/streembit-blockchain/blob/main/docs/specifications/streembit-sbrit-protocol-specification.md).
 
-The repository is also the npm package `streembit-blockchain-registry`. The package holds the Open Call documents, the policy files and the contract input files. It has no code and no dependencies: installing it puts the files on a node's disk.
+The repository is also the npm package `streembit-blockchain-registry`. The package holds the Open Call documents, the policy files, the contract input files and the client settings files. It has no code and no dependencies: installing it puts the files on a node's disk.
 
 ## Open Calls
 
@@ -51,3 +51,22 @@ The bootstrap of a chain publishes the governance rules and the mint rules and r
 | `acnode_application.json` | The application of the policy's Accountable Node |
 
 `testnet-1` and `mainnet-1` hold the protocol's mint schedule: 100 SBRIT scheduled per one-hour slot. `devnet-1` schedules 1,000 SBRIT per 2-minute slot, so that mints, deposits and payouts are visible in minutes on a development network.
+
+## Client settings
+
+A client of the blockchain, such as the CLI or a wallet, needs two public addresses: the Accountable Node, which receives signed transactions, and a read mirror, which answers every read. They are in `client-settings`, in one file per network with the network's name, and are part of the npm package. A client takes the addresses of its network and chain from the file, so its user sets none.
+
+| Field | Content |
+|---|---|
+| `network` | The network the file is for: `mainnet`, `testnet` or `devnet` |
+| `chains` | The addresses of each chain of the network, by chain id |
+| `nodeUrl` | The public address of the Accountable Node: transaction submission and multisig requests |
+| `readUrl` | The public address of a read mirror: every read of the chain |
+
+A client settings file is not a policy file: an address can change, and a changed address is published in a new version of the package.
+
+### Published client settings
+
+| File | Network | Chain id | `nodeUrl` | `readUrl` |
+|---|---|---|---|---|
+| `client-settings/mainnet.json` | mainnet | 1 | `https://an.zovolt.com` | `https://data.sbrit.org` |

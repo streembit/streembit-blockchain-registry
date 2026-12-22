@@ -1,0 +1,9 @@
+{
+  "network": "mainnet",
+  "chains": {
+    "1": {
+      "nodeUrl": "https://an.zovolt.com",
+      "readUrl": "https://data.sbrit.org"
+    }
+  }
+}
